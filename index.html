@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>파크캐디 설치</title>
+<style>
+  :root { --cream:#FBF8EE; --forest:#174A35; --ink:#1C2B22; --muted:#55635A; --line:#D6D2C0; --soft:#DCEADD; --warn:#8A4B00; --warnbg:#FFF1D6; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--cream); color:var(--ink); font-family: system-ui, "Noto Sans KR", "Malgun Gothic", sans-serif; font-size:22px; line-height:1.5; word-break:keep-all; }
+  main { max-width:640px; margin:0 auto; padding:24px 20px 60px; }
+  h1 { font-size:36px; margin:0; color:var(--forest); }
+  .sub { color:var(--muted); margin:4px 0 24px; }
+  .get { display:block; text-align:center; text-decoration:none; background:var(--forest); color:#fff; font-size:32px; font-weight:700; padding:26px 16px; border-radius:16px; }
+  .note { margin:14px 0 0; color:var(--muted); font-size:20px; }
+  .ok { margin:28px 0 8px; padding:18px; background:var(--warnbg); color:var(--warn); border-radius:14px; font-weight:700; }
+  h2 { font-size:26px; margin:36px 0 4px; }
+  ol { list-style:none; margin:0; padding:0; counter-reset:step; }
+  li { counter-increment:step; padding:22px 0 22px 64px; border-bottom:1px solid var(--line); position:relative; }
+  li::before { content:counter(step); position:absolute; left:0; top:20px; width:48px; height:48px; border-radius:50%; background:var(--forest); color:#fff; font-size:26px; font-weight:700; display:flex; align-items:center; justify-content:center; }
+  li b.t { display:block; font-size:24px; }
+  .press { display:inline-block; margin:8px 0 0; padding:6px 14px; border:2px solid var(--forest); border-radius:10px; color:var(--forest); font-weight:700; background:#fff; }
+  .small { color:var(--muted); font-size:20px; margin:8px 0 0; }
+  .done { margin-top:32px; padding:22px; background:var(--soft); border-radius:14px; font-weight:700; font-size:24px; color:var(--forest); }
+  footer { margin-top:36px; color:var(--muted); font-size:19px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>파크캐디</h1>
+  <p class="sub">말로 쓰는 파크골프 기록지</p>
+
+  <a class="get" href="https://github.com/letsavetheworld0711/parkcaddie-download/releases/latest/download/parkcaddie.apk">앱 받기</a>
+  <p class="note">갤럭시 휴대폰용입니다. 파일이 커서 와이파이에서 받으세요.</p>
+
+  <p class="ok">받는 중에 경고 화면이 몇 번 나옵니다. 정상입니다. 아래 순서대로 누르시면 됩니다.</p>
+
+  <h2>설치 순서</h2>
+  <ol>
+    <li>
+      <b class="t">위의 "앱 받기"를 누릅니다</b>
+      "유해할 수 있는 파일"이라는 경고가 나오면
+      <br><span class="press">무시하고 다운로드</span>
+    </li>
+    <li>
+      <b class="t">다 받을 때까지 1~2분 기다립니다</b>
+      화면 맨 위를 아래로 쓸어내리면 받는 중인지 보입니다.
+    </li>
+    <li>
+      <b class="t">받은 파일을 엽니다</b>
+      화면 아래나 맨 위 알림에 나오는
+      <br><span class="press">열기</span>
+      <p class="small">안 보이면 "내 파일" 앱 → "다운로드"에서 parkcaddie를 누릅니다.</p>
+    </li>
+    <li>
+      <b class="t">"이 출처의 앱을 설치할 수 없습니다"가 나오면</b>
+      <span class="press">설정</span> 을 누르고
+      <br><span class="press">이 출처 허용</span> 스위치를 켠 다음
+      <br>휴대폰의 뒤로 가기를 한 번 누릅니다.
+    </li>
+    <li>
+      <b class="t">설치를 누릅니다</b>
+      <span class="press">설치</span>
+      <p class="small">"앱 검사" 또는 "알 수 없는 앱" 안내가 나오면 "세부정보 더보기" → "무시하고 설치"를 누릅니다.</p>
+    </li>
+    <li>
+      <b class="t">앱을 엽니다</b>
+      <span class="press">열기</span>
+      <br>마이크와 알림을 물어보면
+      <br><span class="press">허용</span>
+    </li>
+  </ol>
+
+  <p class="done">홈 화면에 "파크캐디"가 생기면 끝입니다.</p>
+
+  <h2>설치가 막힐 때</h2>
+  <p>"보안 위험 자동 차단" 때문에 설치할 수 없다고 나오면:</p>
+  <p><span class="press">설정</span> → <span class="press">보안 및 개인정보 보호</span> → <span class="press">보안 위험 자동 차단</span> 을 끄고, 3번부터 다시 합니다.</p>
+  <p class="small">설치가 끝나면 다시 켜도 됩니다.</p>
+
+  <footer>기록과 음성 메모는 휴대폰 안에만 저장됩니다. 인터넷으로 보내지 않습니다.</footer>
+</main>
+</body>
+</html>
